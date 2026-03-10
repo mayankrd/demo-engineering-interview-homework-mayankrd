@@ -1,0 +1,19 @@
+version: "3.9"
+services:
+  numbers-letters-server:
+    build:
+      context: ./ascii-server-v2
+      tags:
+        - "numbers-letters-server:v1"
+    container_name: numbers-letters-server
+    ports:
+      - "3000:3000"
+
+  homework-server:
+    build:
+      context: ./homework-server
+      tags:
+        - "homework-server:v1"
+    container_name: homework-server
+    ports:
+      - "3001:3001"
